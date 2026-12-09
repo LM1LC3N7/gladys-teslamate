@@ -167,3 +167,5 @@ the status.
   ones after it; delete and create the feature (or the device) again to start
   over, without a restart.
 - Never tested with a real car.
+
+Tesla and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Tesla nor by TeslaMate.

@@ -69,3 +69,5 @@ Handoff document: what is done, what was decided, what comes next.
 
 No dedicated topic: the recap message of the general thread (/t/10385) at
 the first release.
+
+- Official logo (rule of Louis 2026-12-05): none (introuvable). https://www.tesla.com/legal answers 403 (page blocked = unreadable), so no brand rule and no logo could be read; TeslaMate is an open source project without its own brand. Notice names "their respective owner" for Tesla.

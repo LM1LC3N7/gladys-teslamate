@@ -32,3 +32,5 @@ licence file in `node_modules`:
 certificate and its key, for the TLS test of `test/transport.test.js`) are
 copies of its `certs/device.crt` / `certs/device.key`. None of them is part of
 the image.
+
+Tesla and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Tesla nor by TeslaMate.

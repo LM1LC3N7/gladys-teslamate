@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Tesla (no logo: the Tesla site is not readable, so no official logo could be taken)
+
 ## [0.1.2] - 2026-12-04
 
 ### Security

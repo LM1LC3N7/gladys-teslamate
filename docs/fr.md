@@ -179,3 +179,5 @@ comptés dans le statut.
   5 000 000 km) bloque les suivantes, plus basses ; supprimez puis recréez la
   fonctionnalité (ou l'appareil) pour repartir, sans redémarrer.
 - Jamais testé avec une vraie voiture.
+
+Tesla et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Tesla ni avec TeslaMate, et non approuvée par eux.

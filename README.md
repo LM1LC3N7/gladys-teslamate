@@ -69,3 +69,5 @@ Apache-2.0 (`LICENSE`). TeslaMate (AGPL-3.0) is neither included nor ported:
 only its documented MQTT messages are read. See
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (also shipped in the Docker
 image).
+
+Tesla and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Tesla nor by TeslaMate.
